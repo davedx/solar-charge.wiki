@@ -1,3 +1,5 @@
-On the Settings page you need to enter the IP address of your inverter.
+There are two ways to find your inverter's IP address. The recommended way is to select an inverter found on your network using the "Find inverters" button. Click on the IP address to fill it in.
 
-Currently only Omnik inverters are supported. You can find the IP address on the display of the inverter by toggling the display mode. See this helpful YouTube video for how: https://www.youtube.com/watch?v=aZPkxaGghF4
+If that doesn't work, you can also find the IP address on the display of the inverter itself by toggling the display mode. See this helpful YouTube video for how: https://www.youtube.com/watch?v=aZPkxaGghF4
+
+Currently only Omnik inverters are supported.
